@@ -71,7 +71,7 @@ span {
     width: 7rem;
     height: 40px;
     border: 2px solid #ddd;
-    font-size: 18px;
+    font-size: 15px;
     height: 45px;
 }
 
@@ -90,7 +90,7 @@ span {
     color: #333;
     outline: none;
     transition: all 0.2s;
-    padding: 3px;
+    padding: 0 3px 0;
 }
 
 #year:hover {
@@ -114,6 +114,7 @@ span {
     transition: all 0.3s ease;
     box-shadow: 0 0 5px rgba(59, 130, 246, 0.3);
     margin: 1rem;
+    cursor: pointer;
 }
 
 #result {
@@ -161,6 +162,9 @@ span {
     color: #b3b3b3;
     font-size: 0.9rem;
 }
+#error {
+    color: red;
+}
 
 footer {
     display: flex;
@@ -190,6 +194,10 @@ footer {
 #next:hover {
     background-color: #000;
     color: #fff;
+}
+
+.hidden {
+    display: none;
 }
 
 /* responsive */
