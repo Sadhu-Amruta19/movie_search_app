@@ -200,6 +200,12 @@ footer {
     display: none;
 }
 
+#current_page,
+#total_pages {
+    font-weight: 600;
+    color: #000;
+}
+
 /* responsive */
 
 @media (max-width: 547px) {
